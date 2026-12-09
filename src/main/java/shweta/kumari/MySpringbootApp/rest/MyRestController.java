@@ -8,6 +8,8 @@ import shweta.kumari.MySpringbootApp.Coach;
 import shweta.kumari.MySpringbootApp.service.CompanyService;
 import shweta.kumari.MySpringbootApp.service.EmployeeService;
 import shweta.kumari.MySpringbootApp.service.StudentService;
+import shweta.kumari.external.PaymentService;
+import shweta.kumari.notification.NotificationService;
 
 @RestController
 public class MyRestController {
@@ -16,6 +18,8 @@ public class MyRestController {
     private final CompanyService companyService;
     private  final EmployeeService employeeService;
     private  final StudentService studentService;
+    @Autowired
+    private PaymentService paymentService;
 
     private final Coach myCoach;
 
@@ -71,6 +75,11 @@ public class MyRestController {
     public String getDailyWorkout(){
         return myCoach.getDailyWorkout();
     }
+    @GetMapping("/payment")
+    public String processPayment(){
+        return paymentService.processPayment();
+    }
+
 
 }
 
