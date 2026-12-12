@@ -10,7 +10,6 @@ import shweta.kumari.MySpringbootApp.service.OrderService;
 @RestController
 @RequestMapping("/order/v1")
 public class OrderControllerV1 {
-
     @Autowired
 OrderService orderService;
 
@@ -21,7 +20,7 @@ public OrderResponseV1 getOrder(@PathVariable Long id){
 }
 
     @PostMapping("/add")
-    public Order createOrder(@RequestBody Order order){
+    public Order placeOrder(@RequestBody Order order){
         return  orderService.createOrder(order);
     }
 

@@ -177,4 +177,25 @@ public class Order {
     public void setEstimatedDeliveryDate(LocalDate estimatedDeliveryDate) {
         this.estimatedDeliveryDate = estimatedDeliveryDate;
     }
+
+    @Override
+    public String toString() {
+        return "Order{" +
+                "id=" + id +
+                ", customerId=" + customerId +
+                ", customerName='" + customerName + '\'' +
+                ", productId=" + productId +
+                ", productName='" + productName + '\'' +
+                ", quantity=" + quantity +
+                ", unitPrice=" + unitPrice +
+                ", totalAmount=" + totalAmount +
+                ", discount=" + discount +
+                ", tax=" + tax +
+                ", deliveryCharges=" + deliveryCharges +
+                ", paymentMethod='" + paymentMethod + '\'' +
+                ", paymentStatus='" + paymentStatus + '\'' +
+                ", status='" + status + '\'' +
+                ", estimatedDeliveryDate=" + estimatedDeliveryDate +
+                '}';
+    }
 }
