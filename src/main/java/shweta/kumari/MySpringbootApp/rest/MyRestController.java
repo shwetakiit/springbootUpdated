@@ -21,7 +21,7 @@ public class MyRestController {
     @Autowired
     private PaymentService paymentService;
 
-    private final Coach myCoach;
+    //private final Coach myCoach;
 
     //Inject properties for team.name and coach.name
     @Value("${coach.name}")    //Inject properties using @Value
@@ -32,11 +32,11 @@ public class MyRestController {
     @Value("#{10+20}") int noOfTeam;  //It can use for expression langugae
 
     @Autowired // It is optional If we have only one constructor
-    public MyRestController(CompanyService companyService, EmployeeService employeeService, StudentService studentService, Coach myCoach) {
+    public MyRestController(CompanyService companyService, EmployeeService employeeService, StudentService studentService/* Coach myCoach*/) {
         this.companyService=companyService;
         this.employeeService=employeeService;
         this.studentService = studentService;
-        this.myCoach = myCoach;
+        //this.myCoach = myCoach;
     }
 
 
@@ -71,10 +71,10 @@ public class MyRestController {
         return studentService.getStudentDetails();
     }
 
-    @GetMapping("/dailyworkout")
+/*    @GetMapping("/dailyworkout")
     public String getDailyWorkout(){
         return myCoach.getDailyWorkout();
-    }
+    }*/
     @GetMapping("/payment")
     public String processPayment(){
         return paymentService.processPayment();
