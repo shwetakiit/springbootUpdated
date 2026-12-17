@@ -9,11 +9,14 @@ import shweta.kumari.MySpringbootApp.repository.OrderRepository;
 @Service
 public class OrderService {
 
+    //Field Injection
     @Autowired
     private   OrderRepository orderRepository;
 
     private EmailNotificationService emailNotificationService;
     private SMSNotificationService smsNotificationService;
+
+    //Setter Injection
     @Autowired
    public void  setEmailService( EmailNotificationService emailService){
         this.emailNotificationService=emailService;

@@ -1,8 +1,6 @@
 package shweta.kumari.MySpringbootApp.model;
 
 import jakarta.persistence.*;
-import org.hibernate.annotations.AnyDiscriminatorImplicitValues;
-
 import java.time.LocalDate;
 
 @Entity
